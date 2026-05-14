@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Clonazepan, panadería artesanal de barrio en Montevideo."
+    />
+    <title>clonaze___pan / Clonazepan</title>
+
+    <!-- Fuentes: reemplazar este bloque solo si cambia la identidad tipográfica. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Caveat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <!-- Asset reemplazable: /assets/logo-clonazepan.png -->
+          <img src="assets/logo-clonazepan.png" alt="clonaze___pan Clonazepan" />
+        </a>
+
+        <nav class="main-nav" data-nav aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#productos">Productos</a>
+          <a href="#almuerzos">Almuerzos</a>
+          <a href="#encargos">Encargos</a>
+          <a href="#nosotros">Nosotros</a>
+        </nav>
+
+        <!-- Links reales: actualizar número o redes si el cliente los cambia. -->
+        <a class="contact-button" href="https://wa.me/59895100105" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+          Contacto
+          <svg class="wa-glyph" viewBox="0 0 32 32" aria-hidden="true">
+            <path
+              d="M16.02 3.45c-6.84 0-12.4 5.45-12.4 12.16 0 2.14.58 4.23 1.68 6.06L3.5 28.55l7.07-1.79a12.7 12.7 0 0 0 5.45 1.23c6.84 0 12.4-5.45 12.4-12.16S22.86 3.45 16.02 3.45Zm0 22.44c-1.8 0-3.55-.47-5.1-1.36l-.36-.21-4.18 1.06 1.07-4.02-.24-.39a10.02 10.02 0 0 1-1.55-5.36c0-5.55 4.65-10.07 10.36-10.07 5.7 0 10.35 4.52 10.35 10.07 0 5.56-4.65 10.08-10.35 10.08Zm5.68-7.54c-.31-.15-1.84-.9-2.13-1-.28-.1-.49-.15-.7.15-.2.3-.8.99-.98 1.19-.18.2-.36.22-.67.07-.31-.15-1.31-.47-2.49-1.5-.92-.8-1.54-1.8-1.72-2.1-.18-.3-.02-.46.14-.61.14-.14.31-.36.47-.53.16-.18.2-.3.31-.5.1-.2.05-.37-.03-.52-.08-.15-.7-1.65-.96-2.26-.25-.59-.51-.5-.7-.51h-.6c-.2 0-.53.07-.81.37-.28.3-1.07 1.02-1.07 2.5 0 1.48 1.1 2.9 1.25 3.1.16.2 2.15 3.2 5.2 4.48.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.74 2.1-1.45.26-.71.26-1.32.18-1.45-.08-.13-.28-.2-.59-.35Z"
+            />
+          </svg>
+        </a>
+
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="script-title brush">El pan de tus sueños</p>
+          <p class="hero-text">
+            Panadería artesanal de barrio. Productos frescos todos los días,
+            hechos con ingredientes reales y mucho amor.
+          </p>
+          <a class="button button-black" href="#productos">
+            Ver productos
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <span class="doodle heart" aria-hidden="true"></span>
+          <span class="doodle lines" aria-hidden="true"></span>
+          <span class="doodle smile" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Asset reemplazable: /assets/hero-pan.png. Si falta, JS usa pan-leche.png. -->
+          <img
+            src="assets/hero-pan.png"
+            data-fallback="assets/pan-leche.png"
+            alt="Pan de leche artesanal recién horneado"
+          />
+          <div class="love-badge">Hecho<br />con<br />amor <span>♡</span></div>
+        </div>
+      </section>
+
+      <section class="favorites section-reveal" id="productos">
+        <div class="section-shell favorites-shell">
+          <div class="section-heading">
+            <h1>Nuestros <span>favoritos ♡</span></h1>
+            <a href="#encargos" class="text-link">Ver todos <span>→</span></a>
+          </div>
+
+          <div class="product-grid">
+            <!-- Productos: cambiar imagen, texto o links desde este bloque. -->
+            <article class="product-card stagger">
+              <img src="assets/croissant.png" data-fallback="assets/pan-leche.png" alt="Croissant clásico" />
+              <h2>Croissant clásico</h2>
+              <span class="card-heart">♡</span>
+            </article>
+            <article class="product-card stagger">
+              <img src="assets/conitos-chocolate.png" data-fallback="assets/pan-leche.png" alt="Conitos de dulce" />
+              <h2>Conitos de dulce</h2>
+              <span class="card-heart">♡</span>
+            </article>
+            <article class="product-card stagger">
+              <img src="assets/pan-leche.png" data-fallback="assets/croissant.png" alt="Pan de leche" />
+              <h2>Pan de leche</h2>
+              <span class="card-heart">♡</span>
+            </article>
+            <article class="product-card stagger">
+              <img src="assets/sandwich-milanesa.png" data-fallback="assets/pan-leche.png" alt="Milanesa al pan" />
+              <h2>Milanesa al pan</h2>
+              <span class="card-heart">♡</span>
+            </article>
+            <article class="product-card stagger">
+              <img src="assets/croissant-jyq.png" data-fallback="assets/croissant.png" alt="Medialuna de jamón y queso" />
+              <h2>Medialuna de jamón y queso</h2>
+              <span class="card-heart">♡</span>
+            </article>
+            <article class="product-card stagger">
+              <img src="assets/factura-membrillo.png" data-fallback="assets/croissant.png" alt="Roll de canela" />
+              <h2>Roll de canela</h2>
+              <span class="card-heart">♡</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="lunch section-reveal" id="almuerzos">
+        <div class="section-shell lunch-shell">
+          <div class="lunch-intro">
+            <p class="script-kicker">Clona</p>
+            <h2>Almuerzos</h2>
+            <p>
+              Ricos, caseros y al paso. Combiná tu almuerzo con una Coca 600ml.
+            </p>
+            <a class="button button-black" href="#encargos">
+              Ver más almuerzos
+              <span aria-hidden="true">→</span>
+            </a>
+            <span class="doodle smile lunch-smile" aria-hidden="true"></span>
+          </div>
+
+          <div class="combo-list">
+            <article class="combo-card stagger">
+              <span class="combo-number">1</span>
+              <img src="assets/sandwich-milanesa.png" data-fallback="assets/pan-leche.png" alt="Milanesa al pan" />
+              <h3>Milanesa al pan + Coca 600</h3>
+              <p class="price">$390</p>
+            </article>
+            <article class="combo-card stagger">
+              <span class="combo-number">2</span>
+              <img src="assets/tarta-dia.png" data-fallback="assets/empanadas.png" alt="Tarta del día" />
+              <h3>Tarta del día + Coca 600</h3>
+              <p class="price">$259</p>
+            </article>
+            <article class="combo-card stagger">
+              <span class="combo-number">3</span>
+              <img src="assets/empanadas.png" data-fallback="assets/tarta-dia.png" alt="Dos empanadas" />
+              <h3>2 empanadas + Coca 600</h3>
+              <p class="price">$259</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="orders section-reveal" id="encargos">
+        <div class="orders-inner">
+          <div class="orders-copy">
+            <!-- Asset decorativo reemplazable: /assets/clona-coins.png -->
+            <img src="assets/clona-coins.png" data-fallback="assets/logo-clonazepan.png" alt="" />
+            <div>
+              <p class="script-kicker">Encargos ♡</p>
+              <h2>Para cada ocasión</h2>
+              <p>
+                Tortas, facturas, panes especiales, viandas y más. Contanos qué
+                necesitás y lo preparamos para vos.
+              </p>
+            </div>
+          </div>
+
+          <aside class="whatsapp-card" aria-label="Encargos por WhatsApp">
+            <span class="whatsapp-mark" aria-hidden="true">
+              <svg class="wa-glyph" viewBox="0 0 32 32">
+                <path d="M16.02 3.45c-6.84 0-12.4 5.45-12.4 12.16 0 2.14.58 4.23 1.68 6.06L3.5 28.55l7.07-1.79a12.7 12.7 0 0 0 5.45 1.23c6.84 0 12.4-5.45 12.4-12.16S22.86 3.45 16.02 3.45Zm0 22.44c-1.8 0-3.55-.47-5.1-1.36l-.36-.21-4.18 1.06 1.07-4.02-.24-.39a10.02 10.02 0 0 1-1.55-5.36c0-5.55 4.65-10.07 10.36-10.07 5.7 0 10.35 4.52 10.35 10.07 0 5.56-4.65 10.08-10.35 10.08Zm5.68-7.54c-.31-.15-1.84-.9-2.13-1-.28-.1-.49-.15-.7.15-.2.3-.8.99-.98 1.19-.18.2-.36.22-.67.07-.31-.15-1.31-.47-2.49-1.5-.92-.8-1.54-1.8-1.72-2.1-.18-.3-.02-.46.14-.61.14-.14.31-.36.47-.53.16-.18.2-.3.31-.5.1-.2.05-.37-.03-.52-.08-.15-.7-1.65-.96-2.26-.25-.59-.51-.5-.7-.51h-.6c-.2 0-.53.07-.81.37-.28.3-1.07 1.02-1.07 2.5 0 1.48 1.1 2.9 1.25 3.1.16.2 2.15 3.2 5.2 4.48.73.31 1.3.5 1.74.64.73.23 1.4.2 1.93.12.59-.09 1.84-.74 2.1-1.45.26-.71.26-1.32.18-1.45-.08-.13-.28-.2-.59-.35Z" />
+              </svg>
+            </span>
+            <div>
+              <h2>Hacé tu encargo por WhatsApp</h2>
+              <p>Respondemos rápido :)</p>
+            </div>
+            <!-- Link real de WhatsApp. -->
+            <a class="button button-black" href="https://wa.me/59895100105" target="_blank" rel="noopener">
+              Escribinos
+              <span aria-hidden="true">→</span>
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="gallery section-reveal" id="nosotros">
+        <div class="gallery-heading">
+          <h2>De nuestro mostrador a tu mesa</h2>
+          <!-- Link real de Instagram. -->
+          <a href="https://www.instagram.com/clonaze___pan/" target="_blank" rel="noopener" class="text-link">Seguinos en Instagram <span>↗</span></a>
+        </div>
+        <div class="gallery-strip" aria-label="Galería de productos y local">
+          <!-- Fotos reemplazables cuando estén disponibles. -->
+          <img src="assets/gallery-1.png" data-fallback="assets/croissant.png" alt="Producto de mostrador" />
+          <img src="assets/gallery-2.png" data-fallback="assets/croissant-jyq.png" alt="Medialuna artesanal" />
+          <img src="assets/gallery-3.png" data-fallback="assets/conitos-chocolate.png" alt="Dulce de panadería" />
+          <img src="assets/gallery-4.png" data-fallback="assets/factura-membrillo.png" alt="Roll de canela" />
+          <img src="assets/gallery-5.png" data-fallback="assets/pan-leche.png" alt="Mesa de panadería" />
+          <img src="assets/storefront.png" data-fallback="assets/logo-clonazepan.png" alt="Frente del local" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-clonazepan.png" alt="Clonazepan" />
+          <p>
+            El pan de tus sueños. Panadería de barrio, hecha con amor, todos los
+            días para acompañar tu día.
+          </p>
+        </div>
+
+        <div>
+          <h2>Dónde estamos</h2>
+          <p>Bvr. España 2138</p>
+          <p>Montevideo</p>
+          <p>Uruguay</p>
+          <!-- Link real de Google Maps. -->
+          <a class="mini-button" href="https://www.google.com/maps/search/?api=1&query=Bvr.%20Espa%C3%B1a%202138%2C%20Montevideo%2C%20Uruguay" target="_blank" rel="noopener">Ver en mapa <span>→</span></a>
+        </div>
+
+        <div>
+          <h2>Horarios</h2>
+          <p>Mar a Dom</p>
+          <p>8:00 a 13:00 hs</p>
+          <p>16:00 a 19:30 hs</p>
+          <p>Lunes cerrado</p>
+        </div>
+
+        <div>
+          <h2>Conectemos</h2>
+          <p><a href="https://wa.me/59895100105" target="_blank" rel="noopener">WhatsApp</a></p>
+          <p>095 100 105</p>
+          <p><a href="https://www.instagram.com/clonaze___pan/" target="_blank" rel="noopener">Instagram @clonaze___pan</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">♡ Hecho con amor en Montevideo ♡</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
